@@ -106,7 +106,7 @@ brain-scan-ai/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/Mananchovatiya/brain-scan-ai.git
+git clone https://github.com/nency26/Brain-Scan-AI.git
 cd brain-scan-ai
 npm install
 ```
